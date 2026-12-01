@@ -1,0 +1,137 @@
+{
+  "services": {
+    "api": {
+      "version": "1.0.0",
+      "operations": {
+        "/GetActiveDBA": {
+          "GET": {
+            "contentType": "application/json",
+            "statusCode": 200,
+            "entity": {
+              "type": "class",
+              "name": "DBA",
+              "function": "GetActiveDBA",
+              "arg": [
+                {
+                  "ablName": "pcResponse",
+                  "ablType": "LONGCHAR",
+                  "ioMode": "OUTPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "/GetAllDBA": {
+          "GET": {
+            "contentType": "application/json",
+            "statusCode": 200,
+            "entity": {
+              "type": "class",
+              "name": "DBA",
+              "function": "GetAllDBA",
+              "arg": [
+                {
+                  "ablName": "pcResponse",
+                  "ablType": "LONGCHAR",
+                  "ioMode": "OUTPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "/GetMonthMessage": {
+          "GET": {
+            "contentType": "application/json",
+            "statusCode": 200,
+            "entity": {
+              "type": "class",
+              "name": "MonthMessage",
+              "function": "GetMonthMessage",
+              "arg": [
+                {
+                  "ablName": "pcResponse",
+                  "ablType": "LONGCHAR",
+                  "ioMode": "OUTPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "/UpdateMonthlyMessage": {
+          "POST": {
+            "contentType": "application/json",
+            "statusCode": 200,
+            "entity": {
+              "type": "class",
+              "name": "MonthMessage",
+              "function": "UpdateMonthlyMessage",
+              "arg": [
+                {
+                  "ablName": "poRequest",
+                  "ablType": "Progress.Json.ObjectModel.JsonObject",
+                  "ioMode": "INPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                },
+                {
+                  "ablName": "poResponse",
+                  "ablType": "Progress.Json.ObjectModel.JsonObject",
+                  "ioMode": "OUTPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "/CreateMonthlyMessage": {
+          "POST": {
+            "contentType": "application/json",
+            "statusCode": 200,
+            "entity": {
+              "type": "class",
+              "name": "MonthMessage",
+              "function": "CreateMonthlyMessage",
+              "arg": [
+                {
+                  "ablName": "poRequest",
+                  "ablType": "Progress.Json.ObjectModel.JsonObject",
+                  "ioMode": "INPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                },
+                {
+                  "ablName": "poResponse",
+                  "ablType": "Progress.Json.ObjectModel.JsonObject",
+                  "ioMode": "OUTPUT",
+                  "msgElem": {
+                    "type": "body",
+                    "name": null
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
